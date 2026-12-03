@@ -2,7 +2,7 @@ name: Container (main)
 
 # Rolling container build for every push to main.
 #
-# Produces `ghcr.io/netresearch/ldap-manager:main` (plus any extra tags
+# Produces `ghcr.io/lufox-digital/ldap-manager:main` (plus any extra tags
 # docker/metadata-action adds). Uses the same binary-selector
 # Dockerfile + platforms as release.yml — the only difference is that
 # release.yml downloads pre-built binaries from the GitHub Release,
@@ -34,7 +34,7 @@ concurrency:
 jobs:
   container:
     name: Build :main container image
-    uses: netresearch/.github/.github/workflows/build-container.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container.yml@main
     permissions:
       contents: read
       packages: write
