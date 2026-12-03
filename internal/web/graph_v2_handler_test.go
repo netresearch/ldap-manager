@@ -12,8 +12,8 @@ import (
 	ldap "github.com/netresearch/simple-ldap-go"
 	"github.com/stretchr/testify/require"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
-	"github.com/netresearch/ldap-manager/internal/ldap_cache/cachetest"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache/cachetest"
 )
 
 // bobDN is the seeded user used by the success-path tests. The handler

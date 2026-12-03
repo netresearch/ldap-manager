@@ -8,7 +8,7 @@ import (
 	ldap "github.com/netresearch/simple-ldap-go"
 	"github.com/rs/zerolog/log"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // userInlineEditFields is the whitelist of attributes that can be edited via

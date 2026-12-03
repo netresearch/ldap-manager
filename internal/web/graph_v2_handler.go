@@ -12,8 +12,8 @@ import (
 	"github.com/gofiber/fiber/v3"
 	"github.com/rs/zerolog/log"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // handleGraphJSON serves /api/graph.json?entity=<dn>&depth=<N>. Response

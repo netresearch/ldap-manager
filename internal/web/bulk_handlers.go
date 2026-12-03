@@ -20,7 +20,7 @@ import (
 	ldap "github.com/netresearch/simple-ldap-go"
 	"github.com/rs/zerolog/log"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // bulkRedirectAfter computes the post-action redirect target for a bulk

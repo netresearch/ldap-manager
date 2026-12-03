@@ -11,7 +11,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
 )
 
 // mockLDAPClientForIntegration wraps the real LDAP client for cache manager

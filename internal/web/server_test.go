@@ -21,7 +21,7 @@ import (
 	"github.com/stretchr/testify/require"
 	bolt "go.etcd.io/bbolt"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
 )
 
 // staticComponent creates a templ.Component that renders static text.

@@ -28,8 +28,8 @@ import (
 	"github.com/stretchr/testify/require"
 	bolt "go.etcd.io/bbolt"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
-	"github.com/netresearch/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/options"
 )
 
 // ldapIntegrationEnv holds the LDAP integration test environment.

@@ -15,7 +15,7 @@ import (
 	ldap "github.com/netresearch/simple-ldap-go"
 	"github.com/rs/zerolog/log"
 
-	"github.com/netresearch/ldap-manager/internal/retry"
+	"github.com/lufox-digital/ldap-manager/internal/retry"
 )
 
 // LDAPClient interface defines the LDAP operations needed by the cache manager.

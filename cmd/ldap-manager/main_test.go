@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	internalversion "github.com/netresearch/ldap-manager/internal/version"
+	internalversion "github.com/lufox-digital/ldap-manager/internal/version"
 )
 
 func TestForwardBuildMetadata(t *testing.T) {

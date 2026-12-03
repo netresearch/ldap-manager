@@ -12,7 +12,7 @@ import (
 
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // fakeExpiryResolver stands in for the LDAP client so the collection logic can

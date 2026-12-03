@@ -1,7 +1,7 @@
 // Package web — helpers for seeding the command palette's empty-query state.
 package web
 
-import "github.com/netresearch/ldap-manager/internal/web/templates"
+import "github.com/lufox-digital/ldap-manager/internal/web/templates"
 
 // paletteContextFor returns the pinned slice a page's palette should seed
 // from on empty-query open. Safe on nil pinnedStore / empty viewerDN /

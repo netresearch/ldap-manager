@@ -10,7 +10,7 @@ import (
 
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // buildComputerDrawerVM hydrates the computer drawer view-model for a given

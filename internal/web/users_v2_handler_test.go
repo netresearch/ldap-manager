@@ -13,7 +13,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache/cachetest"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache/cachetest"
 )
 
 const disableButton = `action="/users/bulk?action=disable"`

@@ -9,7 +9,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/netresearch/ldap-manager/internal/integration"
+	"github.com/lufox-digital/ldap-manager/internal/integration"
 )
 
 // sharedLDAP is the one OpenLDAP testcontainer of this test binary. The

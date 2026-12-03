@@ -22,7 +22,7 @@ import (
 	"github.com/gofiber/fiber/v3"
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/options"
 )
 
 // newAppForCoverage creates a fully-wired *App without any real LDAP

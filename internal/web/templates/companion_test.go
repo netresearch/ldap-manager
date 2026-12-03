@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/netresearch/ldap-manager/internal/web/static"
+	"github.com/lufox-digital/ldap-manager/internal/web/static"
 )
 
 func TestLoginWizardProgressiveEnhancement(t *testing.T) {

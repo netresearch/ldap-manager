@@ -82,7 +82,7 @@
 //	import (
 //	    "context"
 //	    ldap "github.com/netresearch/simple-ldap-go"
-//	    ldappool "github.com/netresearch/ldap-manager/internal/ldap"
+//	    ldappool "github.com/lufox-digital/ldap-manager/internal/ldap"
 //	)
 //
 //	// Create base LDAP client (read-only credentials)

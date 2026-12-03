@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/netresearch/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/options"
 )
 
 // hintFragment is the part of the warning that names the setting. Matching on

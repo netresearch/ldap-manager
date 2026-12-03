@@ -16,7 +16,7 @@ import (
 	"github.com/gofiber/storage/memory/v2"
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/options"
 )
 
 // TestCookieSecurityWithHTTPS verifies secure cookie configuration for HTTPS environments

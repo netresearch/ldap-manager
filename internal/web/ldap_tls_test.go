@@ -16,7 +16,7 @@ import (
 
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/options"
 )
 
 // staticRSALDAPSServer starts a TLS 1.2 listener that offers only

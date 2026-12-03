@@ -14,7 +14,7 @@ import (
 	"github.com/gofiber/storage/memory/v2"
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
 )
 
 // setupHealthTestApp creates a test application for health endpoint testing (with service account)

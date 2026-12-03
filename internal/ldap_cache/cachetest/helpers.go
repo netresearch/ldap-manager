@@ -6,7 +6,7 @@ package cachetest
 import (
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
 )
 
 // NewUserWithDN builds a ldap.User with dn/cn populated. Use only in tests.

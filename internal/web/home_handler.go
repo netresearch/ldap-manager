@@ -6,7 +6,7 @@ import (
 
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // handleHomeV2 renders the signed-in home page (spec §6.6).

@@ -10,7 +10,7 @@ import (
 	"github.com/gofiber/fiber/v3"
 	ldap "github.com/netresearch/simple-ldap-go"
 
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // defaultExpiryWindowDays is the "expiring soon" horizon when no ?days= is

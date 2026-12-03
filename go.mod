@@ -1,4 +1,4 @@
-module github.com/netresearch/ldap-manager
+module github.com/lufox-digital/ldap-manager
 
 go 1.27.0
 

@@ -52,7 +52,7 @@
 // Display version information in the application:
 //
 //	import (
-//	    "github.com/netresearch/ldap-manager/internal/version"
+//	    "github.com/lufox-digital/ldap-manager/internal/version"
 //	    "github.com/rs/zerolog/log"
 //	)
 //

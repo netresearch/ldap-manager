@@ -22,10 +22,10 @@ import (
 	"github.com/rs/zerolog/log"
 	bolt "go.etcd.io/bbolt"
 
-	"github.com/netresearch/ldap-manager/internal/ldap_cache"
-	"github.com/netresearch/ldap-manager/internal/options"
-	"github.com/netresearch/ldap-manager/internal/web/static"
-	"github.com/netresearch/ldap-manager/internal/web/templates"
+	"github.com/lufox-digital/ldap-manager/internal/ldap_cache"
+	"github.com/lufox-digital/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/web/static"
+	"github.com/lufox-digital/ldap-manager/internal/web/templates"
 )
 
 // App represents the main web application structure.

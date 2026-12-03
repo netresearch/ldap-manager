@@ -19,8 +19,8 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/netresearch/ldap-manager/internal/options"
-	"github.com/netresearch/ldap-manager/internal/web"
+	"github.com/lufox-digital/ldap-manager/internal/options"
+	"github.com/lufox-digital/ldap-manager/internal/web"
 )
 
 // Bootstrap constants shared between the pre-seeded OpenLDAP container and the

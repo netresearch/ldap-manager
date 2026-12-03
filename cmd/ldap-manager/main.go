@@ -15,9 +15,9 @@ import (
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
 
-	"github.com/netresearch/ldap-manager/internal/options"
-	internalversion "github.com/netresearch/ldap-manager/internal/version"
-	"github.com/netresearch/ldap-manager/internal/web"
+	"github.com/lufox-digital/ldap-manager/internal/options"
+	internalversion "github.com/lufox-digital/ldap-manager/internal/version"
+	"github.com/lufox-digital/ldap-manager/internal/web"
 )
 
 const (

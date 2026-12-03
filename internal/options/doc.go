@@ -19,7 +19,7 @@
 // Basic usage in main.go:
 //
 //	import (
-//	    "github.com/netresearch/ldap-manager/internal/options"
+//	    "github.com/lufox-digital/ldap-manager/internal/options"
 //	    "github.com/rs/zerolog/log"
 //	)
 //
