@@ -469,8 +469,8 @@ curl http://localhost:3000/debug/ldap-pool
 
 ### Project Resources
 
-- **simple-ldap-go v1.5.0:** <https://github.com/netresearch/simple-ldap-go>
-  - Our Contribution: [PR #45 - Multi-key Indexed Cache](https://github.com/netresearch/simple-ldap-go/pull/45)
+- **simple-ldap-go v1.5.0:** <https://github.com/lufox-digital/simple-ldap-go>
+  - Our Contribution: [PR #45 - Multi-key Indexed Cache](https://github.com/lufox-digital/simple-ldap-go/pull/45)
 - **BBolt:** <https://github.com/etcd-io/bbolt> ([Getting Started](https://github.com/etcd-io/bbolt#getting-started))
 
 ### Learning Resources

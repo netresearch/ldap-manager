@@ -25,7 +25,7 @@ for performance, security, and maintainability.
 - **Backend**: Go 1.21+ with Fiber web framework
 - **Frontend**: HTML templates with TailwindCSS, minimal JavaScript
 - **Templating**: [templ](https://templ.guide/) for type-safe HTML generation
-- **LDAP**: [simple-ldap-go](https://github.com/netresearch/simple-ldap-go) with connection pooling
+- **LDAP**: [simple-ldap-go](https://github.com/lufox-digital/simple-ldap-go) with connection pooling
 - **Session Storage**: In-memory or BoltDB persistent storage
 - **Build System**: Go modules with Makefile automation
 

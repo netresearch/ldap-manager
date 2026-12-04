@@ -111,7 +111,7 @@
 // upstream to simple-ldap-go v1.5.0 via PR #45. This ensures the broader Go LDAP community
 // benefits from these performance optimizations.
 //
-// GitHub: https://github.com/netresearch/simple-ldap-go/pull/45
+// GitHub: https://github.com/lufox-digital/simple-ldap-go/pull/45
 //
 // # Package Name Convention
 //

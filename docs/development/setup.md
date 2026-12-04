@@ -88,7 +88,7 @@ pip install pre-commit
 
 ```bash
 # Clone the repository
-git clone https://github.com/netresearch/ldap-manager.git
+git clone https://github.com/lufox-digital/ldap-manager.git
 cd ldap-manager
 
 # Install all dependencies and development tools

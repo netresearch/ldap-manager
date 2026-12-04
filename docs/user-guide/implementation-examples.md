@@ -22,7 +22,7 @@ Get LDAP Manager running in 10 minutes with Docker:
 
 ```bash
 # 1. Clone or download configuration template
-curl -O https://raw.githubusercontent.com/netresearch/ldap-manager/main/.env.example
+curl -O https://raw.githubusercontent.com/lufox-digital/ldap-manager/main/.env.example
 mv .env.example .env
 
 # 2. Edit configuration (minimum required settings)

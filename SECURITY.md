@@ -11,7 +11,7 @@
 If you discover a security vulnerability in ldap-manager, please report it responsibly:
 
 1. **Do NOT** open a public GitHub issue for security vulnerabilities
-2. **Use** [GitHub's private vulnerability reporting](https://github.com/netresearch/ldap-manager/security/advisories/new)
+2. **Use** [GitHub's private vulnerability reporting](https://github.com/lufox-digital/ldap-manager/security/advisories/new)
 3. **Include** a detailed description of the vulnerability and steps to reproduce
 
 ### What to Expect

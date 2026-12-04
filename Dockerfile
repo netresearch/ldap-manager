@@ -33,8 +33,8 @@ FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c86
 
 LABEL org.opencontainers.image.title="LDAP Manager" \
       org.opencontainers.image.description="Web-based LDAP user and group management tool" \
-      org.opencontainers.image.vendor="Netresearch DTT GmbH" \
-      org.opencontainers.image.source="https://github.com/netresearch/ldap-manager" \
+      org.opencontainers.image.vendor="Lufox Digital GmbH" \
+      org.opencontainers.image.source="https://github.com/lufox-digital/ldap-manager" \
       org.opencontainers.image.licenses="MIT"
 
 # Build metadata (populated by docker/metadata-action in build-container.yml).

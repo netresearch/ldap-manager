@@ -12,7 +12,7 @@ entries are useful templates.
 | Question | Answer |
 | --- | --- |
 | Project name | LDAP Manager |
-| Homepage and repository | <https://github.com/netresearch/ldap-manager> |
+| Homepage and repository | <https://github.com/lufox-digital/ldap-manager> |
 | Description | Web-based LDAP administration interface for users, groups and computers, for Active Directory and OpenLDAP |
 | Programming language | Go |
 | License | MIT, [LICENSE](../../LICENSE) — an OSI-approved FLOSS licence, machine-readable in the repository root |
@@ -39,7 +39,7 @@ entries are useful templates.
 
 | Question | Evidence |
 | --- | --- |
-| Bug reporting process | GitHub Issues, <https://github.com/netresearch/ldap-manager/issues> |
+| Bug reporting process | GitHub Issues, <https://github.com/lufox-digital/ldap-manager/issues> |
 | Vulnerability reporting process | [SECURITY.md](../../SECURITY.md) — GitHub private vulnerability reporting |
 | Private reporting channel | Yes, GitHub Security Advisories |
 | Response time | Stated in SECURITY.md |

@@ -352,7 +352,7 @@ func TestUserHandler_Create(t *testing.T) {
 ### Getting Help
 
 - **Documentation**: Check [README.md](README.md)
-- **Issues**: Search [existing issues](https://github.com/netresearch/ldap-manager/issues)
+- **Issues**: Search [existing issues](https://github.com/lufox-digital/ldap-manager/issues)
 
 ### Reporting Bugs
 
