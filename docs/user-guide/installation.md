@@ -86,7 +86,7 @@ Download the latest release from the GitHub releases page.
 
 ```bash
 # Download the latest release (replace with actual version)
-wget https://github.com/netresearch/ldap-manager/releases/download/v1.0.0/ldap-manager-linux-amd64.tar.gz
+wget https://github.com/lufox-digital/ldap-manager/releases/download/v1.0.0/ldap-manager-linux-amd64.tar.gz
 
 # Extract
 tar -xzf ldap-manager-linux-amd64.tar.gz
@@ -133,7 +133,7 @@ For development or custom builds.
 
 ```bash
 # Clone repository
-git clone https://github.com/netresearch/ldap-manager.git
+git clone https://github.com/lufox-digital/ldap-manager.git
 cd ldap-manager
 
 # Install dependencies
@@ -201,7 +201,7 @@ Create `/etc/systemd/system/ldap-manager.service`:
 ```ini
 [Unit]
 Description=LDAP Manager
-Documentation=https://github.com/netresearch/ldap-manager
+Documentation=https://github.com/lufox-digital/ldap-manager
 After=network-online.target
 Wants=network-online.target
 

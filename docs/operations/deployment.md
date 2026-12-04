@@ -389,7 +389,7 @@ sudo chmod 600 /opt/ldap-manager/.env.local
 sudo tee /etc/systemd/system/ldap-manager.service << EOF
 [Unit]
 Description=LDAP Manager - Web-based LDAP directory management
-Documentation=https://github.com/netresearch/ldap-manager
+Documentation=https://github.com/lufox-digital/ldap-manager
 After=network-online.target
 Wants=network-online.target
 

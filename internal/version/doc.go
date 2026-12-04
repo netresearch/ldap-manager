@@ -116,5 +116,5 @@
 //  6. Expose version via health check endpoint for monitoring
 //
 // For release pipeline details, see:
-// https://github.com/netresearch/.github/blob/main/templates/go-app/.github/workflows/release.yml
+// https://github.com/lufox-digital/.github/blob/main/templates/go-app/.github/workflows/release.yml
 package version

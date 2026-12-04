@@ -1,7 +1,7 @@
 # LDAP Manager
 
-[![Template Drift](https://github.com/netresearch/ldap-manager/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/netresearch/ldap-manager/actions/workflows/check-template-drift.yml)
-[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2F99A4?logo=github)](https://github.com/netresearch/.github/tree/main/templates/go-app)
+[![Template Drift](https://github.com/lufox-digital/ldap-manager/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/lufox-digital/ldap-manager/actions/workflows/check-template-drift.yml)
+[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2F99A4?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 
 Supports both Active Directory and OpenLDAP with per-user credential binding.
 
-[![CI](https://github.com/netresearch/ldap-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/ldap-manager/actions/workflows/ci.yml)
-[![Container](https://github.com/netresearch/ldap-manager/actions/workflows/container.yml/badge.svg)](https://github.com/netresearch/ldap-manager/actions/workflows/container.yml)
+[![CI](https://github.com/lufox-digital/ldap-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/ldap-manager/actions/workflows/ci.yml)
+[![Container](https://github.com/lufox-digital/ldap-manager/actions/workflows/container.yml/badge.svg)](https://github.com/lufox-digital/ldap-manager/actions/workflows/container.yml)
 [![codecov](https://codecov.io/gh/netresearch/ldap-manager/graph/badge.svg)](https://codecov.io/gh/netresearch/ldap-manager)
-[![License: MIT](https://img.shields.io/github/license/netresearch/ldap-manager)](LICENSE)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/netresearch/ldap-manager)](go.mod)
-[![Release](https://img.shields.io/github/v/release/netresearch/ldap-manager)](https://github.com/netresearch/ldap-manager/releases/latest)
-[![GHCR](https://img.shields.io/badge/ghcr.io-ldap--manager-blue?logo=docker)](https://github.com/netresearch/ldap-manager/pkgs/container/ldap-manager)
+[![License: MIT](https://img.shields.io/github/license/lufox-digital/ldap-manager)](LICENSE)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/lufox-digital/ldap-manager)](go.mod)
+[![Release](https://img.shields.io/github/v/release/lufox-digital/ldap-manager)](https://github.com/lufox-digital/ldap-manager/releases/latest)
+[![GHCR](https://img.shields.io/badge/ghcr.io-ldap--manager-blue?logo=docker)](https://github.com/lufox-digital/ldap-manager/pkgs/container/ldap-manager)
 
 </div>
 
@@ -164,7 +164,7 @@ is disabled.
 ### Password-expiry roster
 
 `/password-expiry` lists accounts whose LDAP password is expiring, resolved live via
-[simple-ldap-go](https://github.com/netresearch/simple-ldap-go)'s expiry API. It is **admin-only** and needs the service
+[simple-ldap-go](https://github.com/lufox-digital/simple-ldap-go)'s expiry API. It is **admin-only** and needs the service
 account.
 
 An admin is a member of `LDAP_ADMIN_GROUP` **or** an account carrying Active Directory's `adminCount=1`. Note that
@@ -204,7 +204,7 @@ TRAEFIK_HOST=example.com
 
 ## Docker Image
 
-Published to [GitHub Container Registry](https://github.com/netresearch/ldap-manager/pkgs/container/ldap-manager):
+Published to [GitHub Container Registry](https://github.com/lufox-digital/ldap-manager/pkgs/container/ldap-manager):
 
 - **13 MB** distroless runtime (nonroot UID 65532, read-only filesystem, no shell)
 - Multi-platform: `linux/amd64`, `linux/arm64`, `linux/arm/v7`

@@ -348,10 +348,10 @@ Current project health indicators:
 ### Related Projects
 
 - **simple-ldap-go v1.5.0:** Custom LDAP wrapper with indexed cache
-  - **Our Contribution:** [PR #45](https://github.com/netresearch/simple-ldap-go/pull/45) - Multi-key indexed cache
+  - **Our Contribution:** [PR #45](https://github.com/lufox-digital/simple-ldap-go/pull/45) - Multi-key indexed cache
 (287x improvement)
   - **Status:** Merged and released in v1.5.0
-  - **GitHub:** <https://github.com/netresearch/simple-ldap-go>
+  - **GitHub:** <https://github.com/lufox-digital/simple-ldap-go>
 - **BBolt:** Embedded key-value database for sessions
   - **Use Case:** Persistent session storage for development and production
   - **GitHub:** <https://github.com/etcd-io/bbolt>
