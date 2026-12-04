@@ -28,7 +28,7 @@ intentional-drift:
 - path: .github/workflows/container.yml
   reason: "Rolling `:main` container image. The templates/go-app pipeline
     ships only tag-driven releases, but this repo historically shipped a
-    per-main-push container at ghcr.io/netresearch/ldap-manager:main (see
+    per-main-push container at ghcr.io/lufox-digital/ldap-manager:main (see
     the original container.yml deleted in commit ea6f7a3). That deletion
     dropped the rolling build without a replacement. This workflow
     restores it under the new binary-selector Dockerfile model: one job
